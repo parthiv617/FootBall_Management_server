@@ -1,0 +1,44 @@
+{
+  "players": [
+    {
+      "name": "cristiano",
+      "age": 40,
+      "previousClub": "Portugal",
+      "photoUrl": "https://imgs.search.brave.com/eN9BIfd4YEMEP_kwxp85i8QVT5ML2MQ_UejBQKjkz0s/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvcm9u/YWxkby0xNTAwLXgt/MTAzMi1waWN0dXJl/LXg5a3NlODNicDMz/N2NqZWMuanBn",
+      "currentClub": "al-nassr",
+      "id": "e9a3"
+    },
+    {
+      "name": "Messi",
+      "age": 37,
+      "previousClub": "Argentina",
+      "photoUrl": "https://imgs.search.brave.com/TRUI9fywGTxRfqf4o8XlYD-xfXuTOAqPBFzQHBpVR-g/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvbWVz/c2ktMjAyMS11bmhh/cHB5LTR6dGczbTY2/Ym9peGg1MXIuanBn",
+      "currentClub": "Miami",
+      "id": "803a"
+    },
+    {
+      "name": "Valverde",
+      "age": 30,
+      "previousClub": "Uruguay",
+      "photoUrl": "https://imgs.search.brave.com/ePg5WQsjbYYOlEe9lhUgy8e_7BuDIzfhp9o3GDYyCj0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLmdl/dHR5d2FsbHBhcGVy/cy5jb20vd3AtY29u/dGVudC91cGxvYWRz/LzIwMjMvMTAvRmVk/ZXJpY28tVmFsdmVy/ZGUtQXZhdGFyLmpw/Zw",
+      "currentClub": "Real madrid",
+      "id": "6ad8"
+    },
+    {
+      "name": "Mbappe",
+      "age": 25,
+      "previousClub": "France",
+      "photoUrl": "https://imgs.search.brave.com/uB8UmZVG42wTHdTSC7IiETwR5WMXzzVGANj-JxGYym8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJjZy5jb20v/bWVkaWEvdHNfMngv/MTA3MzYud2VicA",
+      "currentClub": "Real madrid",
+      "id": "605f"
+    },
+    {
+      "name": "Rashford",
+      "age": 30,
+      "previousClub": "England",
+      "photoUrl": "https://imgs.search.brave.com/FkuA6F9vlPtu9wtc-SWlEOWL2Rj9aJ7DLgf29bKFW8A/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJjYXZlLmNv/bS93cC93cDExODI3/MTU1LmpwZw",
+      "currentClub": "Barcelona",
+      "id": "baf6"
+    }
+  ]
+}
